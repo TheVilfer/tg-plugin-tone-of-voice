@@ -15,12 +15,12 @@
     "dev": "telegram plugin dev . collect --mock --input '{\"limit\":20}'"
   },
   "devDependencies": {
-    "@better-tg/plugin-sdk": "^0.1.0",
-    "@types/node": "^26.6.2",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
-    "typescript": "^7.0.2",
-    "ultracite": "8.3.1",
-    "vitest": "^5.1.1"
+    "@better-tg/plugin-sdk": "^0.1.1",
+    "@types/node": "^26.6.12",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "typescript": "^7.1.2",
+    "ultracite": "8.4.1",
+    "vitest": "^5.1.2"
   }
 }
